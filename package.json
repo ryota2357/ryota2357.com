@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.5.15",
     "@playwright/test": "1.66.0",
     "@types/node": "24.19.5",
     "@types/unist": "3.0.3",
