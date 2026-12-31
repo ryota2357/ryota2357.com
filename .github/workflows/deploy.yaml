@@ -22,7 +22,7 @@ jobs:
       - name: Install pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with:
-          version: 12.30.1
+          version: 12.31.0
           run_install: false
 
       - name: Setup Node
@@ -34,7 +34,7 @@ jobs:
       - name: Setup deno
         uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # v2.0.5
         with:
-          deno-version: v2.9.9
+          deno-version: v2.9.10
 
       - name: Install dependencies
         run: pnpm install
