@@ -18,13 +18,13 @@ jobs:
       - name: Setup Deno
         uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # v2.0.5
         with:
-          deno-version: v2.9.9
+          deno-version: v2.9.10
 
       - name: Update dependencies
         run: deno run -A jsr:@molt/cli $(find ./scripts/ -name "*.ts") --write
 
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
         with:
           commit-message: "Update deno dependencies"
           title: "Update Deno dependencies"
