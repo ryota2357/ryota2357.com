@@ -40,7 +40,7 @@
     "textlint": "16.1.4",
     "textlint-filter-rule-comments": "1.3.0",
     "textlint-rule-preset-ja-spacing": "3.1.0",
-    "textlint-rule-preset-ja-technical-writing": "12.1.0",
+    "textlint-rule-preset-ja-technical-writing": "13.0.0",
     "unist-util-inspect": "8.1.0"
   }
 }
